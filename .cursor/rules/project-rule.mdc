@@ -1,0 +1,30 @@
+---
+alwaysApply: true
+---
+
+# Project Context
+This is a LinkedIn Voyager Proxy Platform.
+
+## Documentation
+- Read /docs/PRD.md for product requirements
+- Read /docs/SDD.md for technical implementation details
+
+## Instructions for AI
+- Follow the exact API specifications in SDD.md
+- Implement components as defined in the architecture
+- Use the authentication flow described in the docs
+- Follow the security guidelines strictly
+- Match the data structures and error handling patterns
+
+## Tech Stack
+- Frontend: React 18+ with Tailwind CSS
+- Backend: Node.js with Express OR Python with FastAPI
+- No localStorage/sessionStorage (in-memory only)
+- No database (session storage only)
+
+## Critical Rules
+1. NEVER store cookies in frontend
+2. Always encrypt li_at server-side
+3. Follow exact Voyager API header format from SDD
+4. Implement rate limiting as specified
+5. Use exact endpoint paths from API specification

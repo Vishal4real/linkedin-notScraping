@@ -1,0 +1,36 @@
+{
+  "name": "linkedin-voyager-proxy-backend",
+  "version": "1.0.0",
+  "description": "LinkedIn Voyager Proxy Platform - Backend API",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "setup": "node scripts/setup.js",
+    "generate-key": "node scripts/generate-key.js"
+  },
+  "keywords": [
+    "linkedin",
+    "voyager",
+    "proxy",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "compression": "^1.7.4",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.3"
+  }
+}
+
